@@ -1,0 +1,199 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "model": "CP001",
+      "name": "智能手机 X1",
+      "stock": 45,
+      "accessories": [
+        {"accessoryId": 1, "quantity": 1},
+        {"accessoryId": 2, "quantity": 1},
+        {"accessoryId": 3, "quantity": 1},
+        {"accessoryId": 4, "quantity": 2}
+      ]
+    },
+    {
+      "id": 2,
+      "model": "CP002",
+      "name": "智能手机 X2",
+      "stock": 32,
+      "accessories": [
+        {"accessoryId": 1, "quantity": 1},
+        {"accessoryId": 2, "quantity": 1},
+        {"accessoryId": 3, "quantity": 1}
+      ]
+    },
+    {
+      "id": 3,
+      "model": "CP003",
+      "name": "平板电脑 Pro",
+      "stock": 18,
+      "accessories": [
+        {"accessoryId": 1, "quantity": 1},
+        {"accessoryId": 2, "quantity": 1},
+        {"accessoryId": 5, "quantity": 1}
+      ]
+    },
+    {
+      "id": 4,
+      "model": "CP004",
+      "name": "智能手表 S1",
+      "stock": 25,
+      "accessories": [
+        {"accessoryId": 1, "quantity": 1}
+      ]
+    },
+    {
+      "id": 5,
+      "model": "CP005",
+      "name": "无线耳机 Air",
+      "stock": 60,
+      "accessories": [
+        {"accessoryId": 2, "quantity": 1}
+      ]
+    },
+    {
+      "id": 6,
+      "model": "CP006",
+      "name": "笔记本电脑 Pro",
+      "stock": 15,
+      "accessories": [
+        {"accessoryId": 1, "quantity": 1},
+        {"accessoryId": 2, "quantity": 1},
+        {"accessoryId": 6, "quantity": 1}
+      ]
+    },
+    {
+      "id": 7,
+      "model": "CP007",
+      "name": "台式电脑一体机",
+      "stock": 8,
+      "accessories": [
+        {"accessoryId": 1, "quantity": 1},
+        {"accessoryId": 2, "quantity": 1},
+        {"accessoryId": 7, "quantity": 1}
+      ]
+    },
+    {
+      "id": 8,
+      "model": "CP008",
+      "name": "蓝牙音箱 Mini",
+      "stock": 120,
+      "accessories": [
+        {"accessoryId": 1, "quantity": 1}
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": 1,
+      "model": "PJ001",
+      "name": "充电器",
+      "stock": 280
+    },
+    {
+      "id": 2,
+      "model": "PJ002",
+      "name": "数据线",
+      "stock": 350
+    },
+    {
+      "id": 3,
+      "model": "PJ003",
+      "name": "保护壳",
+      "stock": 150
+    },
+    {
+      "id": 4,
+      "model": "PJ004",
+      "name": "屏幕保护膜",
+      "stock": 200
+    },
+    {
+      "id": 5,
+      "model": "PJ005",
+      "name": "耳机",
+      "stock": 90
+    },
+    {
+      "id": 6,
+      "model": "PJ006",
+      "name": "电源适配器",
+      "stock": 45
+    },
+    {
+      "id": 7,
+      "model": "PJ007",
+      "name": "无线鼠标",
+      "stock": 65
+    }
+  ],
+  "stockRecords": [
+    {
+      "id": 1,
+      "timestamp": "2024-01-15 09:30:00",
+      "type": "product",
+      "operation": "in",
+      "model": "CP001",
+      "name": "智能手机 X1",
+      "quantity": 50,
+      "stockAfter": 50,
+      "remark": "首批进货"
+    },
+    {
+      "id": 2,
+      "timestamp": "2024-01-15 09:35:00",
+      "type": "accessory",
+      "operation": "in",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 100,
+      "stockAfter": 100,
+      "remark": "配件采购"
+    },
+    {
+      "id": 3,
+      "timestamp": "2024-01-15 14:20:00",
+      "type": "product",
+      "operation": "out",
+      "model": "CP001",
+      "name": "智能手机 X1",
+      "quantity": 5,
+      "stockAfter": 45,
+      "remark": "销售出库"
+    },
+    {
+      "id": 4,
+      "timestamp": "2024-01-16 10:00:00",
+      "type": "accessory",
+      "operation": "in",
+      "model": "PJ002",
+      "name": "数据线",
+      "quantity": 200,
+      "stockAfter": 200,
+      "remark": "配件补货"
+    },
+    {
+      "id": 5,
+      "timestamp": "2024-01-16 15:30:00",
+      "type": "product",
+      "operation": "in",
+      "model": "CP002",
+      "name": "智能手机 X2",
+      "quantity": 40,
+      "stockAfter": 40,
+      "remark": "新品入库"
+    },
+    {
+      "id": 6,
+      "timestamp": "2024-01-17 09:15:00",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 10,
+      "stockAfter": 90,
+      "remark": "售后更换"
+    }
+  ]
+}

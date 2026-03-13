@@ -1,0 +1,475 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "model": "CP001",
+      "name": "智能手机 X1",
+      "stock": 68,
+      "accessories": [
+        {
+          "accessoryId": 1,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 2,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 3,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 4,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "model": "CP002",
+      "name": "智能手机 X2",
+      "stock": 32,
+      "accessories": [
+        {
+          "accessoryId": 1,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 2,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 3,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "model": "CP003",
+      "name": "平板电脑 Pro",
+      "stock": 18,
+      "accessories": [
+        {
+          "accessoryId": 1,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 2,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 5,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "model": "CP004",
+      "name": "智能手表 S1",
+      "stock": 25,
+      "accessories": [
+        {
+          "accessoryId": 1,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "model": "CP005",
+      "name": "无线耳机 Air",
+      "stock": 60,
+      "accessories": [
+        {
+          "accessoryId": 2,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "model": "CP006",
+      "name": "笔记本电脑 Pro",
+      "stock": 15,
+      "accessories": [
+        {
+          "accessoryId": 1,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 2,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 6,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "model": "CP007",
+      "name": "台式电脑一体机",
+      "stock": 8,
+      "accessories": [
+        {
+          "accessoryId": 1,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 2,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 7,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 1773365938091,
+      "model": "1",
+      "name": "2",
+      "stock": 6,
+      "accessories": [
+        {
+          "accessoryId": 1,
+          "quantity": 2
+        },
+        {
+          "accessoryId": 2,
+          "quantity": 1
+        },
+        {
+          "accessoryId": 3,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 1773366796563,
+      "model": "测试数量",
+      "name": "无线耳机 Air",
+      "stock": 6,
+      "accessories": [
+        {
+          "accessoryId": 1,
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": 1,
+      "model": "PJ001",
+      "name": "充电器",
+      "stock": 336
+    },
+    {
+      "id": 2,
+      "model": "PJ002",
+      "name": "数据线",
+      "stock": 324
+    },
+    {
+      "id": 3,
+      "model": "PJ003",
+      "name": "保护壳",
+      "stock": 124
+    },
+    {
+      "id": 4,
+      "model": "PJ004",
+      "name": "屏幕保护膜",
+      "stock": 154
+    },
+    {
+      "id": 5,
+      "model": "PJ005",
+      "name": "耳机",
+      "stock": 90
+    },
+    {
+      "id": 6,
+      "model": "PJ006",
+      "name": "电源适配器",
+      "stock": 45
+    },
+    {
+      "id": 7,
+      "model": "PJ007",
+      "name": "无线鼠标",
+      "stock": 65
+    }
+  ],
+  "stockRecords": [
+    {
+      "id": 1773368453614,
+      "timestamp": "2026/3/13 10:20:53",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 1,
+      "stockAfter": 336,
+      "remark": ""
+    },
+    {
+      "id": 1773368448734,
+      "timestamp": "2026/3/13 10:20:48",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 1,
+      "stockAfter": 337,
+      "remark": ""
+    },
+    {
+      "id": 1773368445910,
+      "timestamp": "2026/3/13 10:20:45",
+      "type": "accessory",
+      "operation": "in",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 1,
+      "stockAfter": 338,
+      "remark": ""
+    },
+    {
+      "id": 1773368442630,
+      "timestamp": "2026/3/13 10:20:42",
+      "type": "accessory",
+      "operation": "in",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 1,
+      "stockAfter": 337,
+      "remark": ""
+    },
+    {
+      "id": 1773368438614,
+      "timestamp": "2026/3/13 10:20:38",
+      "type": "accessory",
+      "operation": "in",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 1,
+      "stockAfter": 336,
+      "remark": ""
+    },
+    {
+      "id": 1773368434630,
+      "timestamp": "2026/3/13 10:20:34",
+      "type": "accessory",
+      "operation": "in",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 1,
+      "stockAfter": 335,
+      "remark": ""
+    },
+    {
+      "id": 1773367092355,
+      "timestamp": "2026/3/13 09:58:12",
+      "type": "accessory",
+      "operation": "in",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 100,
+      "stockAfter": 334,
+      "remark": ""
+    },
+    {
+      "id": 1773367056271,
+      "timestamp": "2026/3/13 09:57:36",
+      "type": "product",
+      "operation": "in",
+      "model": "CP001",
+      "name": "智能手机 X1",
+      "quantity": 1,
+      "stockAfter": 68,
+      "remark": "3"
+    },
+    {
+      "id": 1773367056271,
+      "timestamp": "2026/3/13 09:57:36",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ004",
+      "name": "屏幕保护膜",
+      "quantity": 2,
+      "stockAfter": 154,
+      "remark": "产品 CP001 入库 1 个，按配置自动扣减 (2×1)"
+    },
+    {
+      "id": 1773367056271,
+      "timestamp": "2026/3/13 09:57:36",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ003",
+      "name": "保护壳",
+      "quantity": 1,
+      "stockAfter": 124,
+      "remark": "产品 CP001 入库 1 个，按配置自动扣减 (1×1)"
+    },
+    {
+      "id": 1773367056271,
+      "timestamp": "2026/3/13 09:57:36",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ002",
+      "name": "数据线",
+      "quantity": 1,
+      "stockAfter": 324,
+      "remark": "产品 CP001 入库 1 个，按配置自动扣减 (1×1)"
+    },
+    {
+      "id": 1773367056267,
+      "timestamp": "2026/3/13 09:57:36",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 1,
+      "stockAfter": 234,
+      "remark": "产品 CP001 入库 1 个，按配置自动扣减 (1×1)"
+    },
+    {
+      "id": 1773366811715,
+      "timestamp": "2026/3/13 09:53:31",
+      "type": "product",
+      "operation": "in",
+      "model": "测试数量",
+      "name": "无线耳机 Air",
+      "quantity": 5,
+      "stockAfter": 6,
+      "remark": "测试33"
+    },
+    {
+      "id": 1773366811715,
+      "timestamp": "2026/3/13 09:53:31",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 15,
+      "stockAfter": 235,
+      "remark": "产品 测试数量 入库 5 个，按配置自动扣减 (3×5)"
+    },
+    {
+      "id": 1773366770331,
+      "timestamp": "2026/3/13 09:52:50",
+      "type": "product",
+      "operation": "in",
+      "model": "1",
+      "name": "2",
+      "quantity": 1,
+      "stockAfter": 6,
+      "remark": "厕所"
+    },
+    {
+      "id": 1773366770331,
+      "timestamp": "2026/3/13 09:52:50",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ003",
+      "name": "保护壳",
+      "quantity": 1,
+      "stockAfter": 125,
+      "remark": "产品 1 入库 1 个，按配置自动扣减 (1×1)"
+    },
+    {
+      "id": 1773366770331,
+      "timestamp": "2026/3/13 09:52:50",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ002",
+      "name": "数据线",
+      "quantity": 1,
+      "stockAfter": 325,
+      "remark": "产品 1 入库 1 个，按配置自动扣减 (1×1)"
+    },
+    {
+      "id": 1773366770331,
+      "timestamp": "2026/3/13 09:52:50",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 2,
+      "stockAfter": 250,
+      "remark": "产品 1 入库 1 个，按配置自动扣减 (2×1)"
+    },
+    {
+      "id": 1773366742179,
+      "timestamp": "2026/3/13 09:52:22",
+      "type": "product",
+      "operation": "in",
+      "model": "CP001",
+      "name": "智能手机 X1",
+      "quantity": 2,
+      "stockAfter": 67,
+      "remark": "3"
+    },
+    {
+      "id": 1773366742179,
+      "timestamp": "2026/3/13 09:52:22",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ004",
+      "name": "屏幕保护膜",
+      "quantity": 4,
+      "stockAfter": 156,
+      "remark": "产品 CP001 入库 2 个，按配置自动扣减 (2×2)"
+    },
+    {
+      "id": 1773366742179,
+      "timestamp": "2026/3/13 09:52:22",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ003",
+      "name": "保护壳",
+      "quantity": 2,
+      "stockAfter": 126,
+      "remark": "产品 CP001 入库 2 个，按配置自动扣减 (1×2)"
+    },
+    {
+      "id": 1773366742179,
+      "timestamp": "2026/3/13 09:52:22",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ002",
+      "name": "数据线",
+      "quantity": 2,
+      "stockAfter": 326,
+      "remark": "产品 CP001 入库 2 个，按配置自动扣减 (1×2)"
+    },
+    {
+      "id": 1773366742179,
+      "timestamp": "2026/3/13 09:52:22",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 2,
+      "stockAfter": 252,
+      "remark": "产品 CP001 入库 2 个，按配置自动扣减 (1×2)"
+    },
+    {
+      "id": 6,
+      "timestamp": "2024-01-17 09:15:00",
+      "type": "accessory",
+      "operation": "out",
+      "model": "PJ001",
+      "name": "充电器",
+      "quantity": 10,
+      "stockAfter": 90,
+      "remark": "售后更换"
+    }
+  ],
+  "lastUpdated": "2026/3/13 10:20:53"
+}
